@@ -1,4 +1,4 @@
-# 🚀 Collab-Sphere X — The Open-Source Metaverse
+# 🚀 Innoverse  X — The Open-Source Metaverse
 
 **Tagline:** *Dream, Build, Collaborate — Open Source, Limitless.*
 
